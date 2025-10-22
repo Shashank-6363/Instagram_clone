@@ -157,3 +157,44 @@
     margin-top: 5px;
     font-size: 14px;
 }
+
+
+/* ----------------------------- */
+
+.mobileTopBar {
+    display: none;
+}
+
+@media screen and (min-width: 320px) and (max-width: 920px) {
+
+    .middleSide {
+        width: 100%;
+        /* border: 1px solid; */
+        padding: 0px 1px;
+        box-sizing: border-box;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .storyBlock {
+        width: 100vw;
+    }
+
+    .postSection {
+        width: 100%;
+    }
+
+    .mobileTopBar {
+        width: 100%;
+        display: inline;
+        padding: 0 20px;
+    }
+
+    .instalogoMobile {
+        width: 103px;
+        margin: 0 20px;
+    }
+
+}

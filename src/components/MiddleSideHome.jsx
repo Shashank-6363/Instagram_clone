@@ -1,7 +1,7 @@
 import {useEffect, useState} from "react";
 import "./MiddleSideHome.css";
 import Posts from "./posts/Posts";
-
+import insta from "../assets/instagram.png";
 function MiddleSideHome() {
   const [stories, setStories] = useState([]);
 
@@ -21,6 +21,12 @@ function MiddleSideHome() {
   console.log(stories);
   return (
     <div className="middleSide">
+      <div className="mobileTopBar">
+        <div className="instalogo">
+          <img className="instalogoMobile" src={insta} alt="instagram photo" />
+        </div>
+      </div>
+
       <div className="storyBlock">
         {stories.map((user, index) => (
           <div key={index} className="storyParticular">
